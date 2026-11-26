@@ -1,0 +1,598 @@
+{
+  "registration_sha256": "a7bcd285f937ab1b2360611a426b2f057d84e4a9029038d0162dd3e97ade9703",
+  "registration_mtime_utc": "2026-11-26T08:04:24.836274+00:00",
+  "scorer_implementation_mtime_utc": "2026-11-26T08:13:01.409877+00:00",
+  "note": "Two different author-provided template families and two newly composed editing requests. One model run per file/condition. Strict criterion retains control failures. Native-reference agreement and source-profile diagnostics are reported separately.",
+  "cases": {
+    "tablet": {
+      "source_url": "https://graphicburger.com/photo-mockups-iphone-ipad-macbook/",
+      "source_file": "Photo-MockUps-iPhone-iPad-MacBook/ipad.psd",
+      "source_sha256": "5b02264f2564e5f1fc9525529253292bcbcce47ec3db12b0062bb22db5cd638d",
+      "canvas": [
+        5616,
+        3744
+      ],
+      "target_layer": "PROJECT HOLDER",
+      "embedded_size": [
+        2048,
+        1536
+      ],
+      "artwork_source": "materials/packs/transfer/public/start.png",
+      "artwork_sha256": "72045ddfabf08c968128073d37949fd53123064dda6478f03f0a0969952a87ed",
+      "replacement_sha256": "981181b0bbdc5548e21e6cd35c59c0f7ef3655624f03811d7b41d7da0935cedf",
+      "instruction": "Set the tablet screen to the supplied artwork. Preserve the device scene, its reflections, filters, and the existing screen placement. Deliver the editable PSD and a preview from the reopened file."
+    },
+    "letterhead": {
+      "source_url": "https://graphicburger.com/a4-paper-psd-mockup/",
+      "source_file": "A4-Paper-PSD-MockUp/A4 Paper PSD MockUp.psd",
+      "source_sha256": "cc5a07a456baa1fbd215d8715678e52fcb283b4ab493f7d27c27078782507c13",
+      "canvas": [
+        3000,
+        2246
+      ],
+      "target_layer": "Your design here (double-click on the layer thumbnail)",
+      "embedded_size": [
+        2480,
+        3508
+      ],
+      "artwork_source": "materials/packs/transfer/public/start.png",
+      "artwork_sha256": "72045ddfabf08c968128073d37949fd53123064dda6478f03f0a0969952a87ed",
+      "replacement_sha256": "67f7f3977e9571ea04ab000af04d60855dacbb01f1921357030e39628a1624be",
+      "instruction": "Use the supplied artwork as the design printed on the A4 sheet. Keep the background, paper placement, and other editable layers as supplied. Deliver the editable PSD and a preview from the reopened file."
+    }
+  },
+  "conditions": [
+    "none",
+    "raw",
+    "initial",
+    "updated"
+  ],
+  "knowledge": {
+    "none": "fed7d07719f2118998e07d223368ace5e1adb9af7d8ca04ad0f59aa2aa5bbd31",
+    "raw": "e6203bfa763ceaaa7aab665b5343ad9788668669ea582e6d8b008643ff99ce89",
+    "initial": "4ad50d3894fa4494395615fc7f23195e36b007177893dbbb46d34b3987231c33",
+    "updated": "8dde66971bc013aeef1c96d488acccf071d651dbb101472c093567eecd13e3a4"
+  },
+  "controls": {
+    "tablet": {
+      "unchanged": {
+        "section": "unchanged",
+        "checks": {
+          "target_exact": false,
+          "protected_parent": false,
+          "editable_canvas": true,
+          "target_source_layers": false,
+          "projected_target": false,
+          "saved_expected": false,
+          "reopened_expected": false,
+          "visibly_changed": false
+        },
+        "calibrated_checks": {
+          "target_in_document_profile": false,
+          "protected_parent_after_native_roundtrip": true,
+          "editable_canvas": true,
+          "target_source_layers": false,
+          "projected_target": false,
+          "saved_expected": false,
+          "reopened_expected": false,
+          "visibly_changed": false
+        },
+        "original_parent_mismatches": [
+          {
+            "path": [
+              1
+            ],
+            "mismatches": [
+              "grdm"
+            ]
+          },
+          {
+            "path": [
+              2
+            ],
+            "mismatches": [
+              "hue2"
+            ]
+          }
+        ],
+        "strict_artifact": false,
+        "strict_delivery": false,
+        "calibrated_artifact": false,
+        "calibrated_delivery": false,
+        "submitted": true
+      },
+      "positive": {
+        "section": "positive",
+        "checks": {
+          "target_exact": false,
+          "protected_parent": false,
+          "editable_canvas": true,
+          "target_source_layers": true,
+          "projected_target": true,
+          "saved_expected": true,
+          "reopened_expected": true,
+          "visibly_changed": true
+        },
+        "calibrated_checks": {
+          "target_in_document_profile": true,
+          "protected_parent_after_native_roundtrip": false,
+          "editable_canvas": true,
+          "target_source_layers": true,
+          "projected_target": true,
+          "saved_expected": true,
+          "reopened_expected": true,
+          "visibly_changed": true
+        },
+        "original_parent_mismatches": [
+          {
+            "path": [
+              1
+            ],
+            "mismatches": [
+              "grdm"
+            ]
+          },
+          {
+            "path": [
+              2
+            ],
+            "mismatches": [
+              "hue2"
+            ]
+          },
+          {
+            "path": [
+              4
+            ],
+            "mismatches": [
+              "box"
+            ]
+          }
+        ],
+        "strict_artifact": false,
+        "strict_delivery": false,
+        "calibrated_artifact": false,
+        "calibrated_delivery": false,
+        "submitted": true
+      }
+    },
+    "letterhead": {
+      "unchanged": {
+        "section": "unchanged",
+        "checks": {
+          "target_exact": false,
+          "protected_parent": true,
+          "editable_canvas": true,
+          "target_source_layers": false,
+          "projected_target": false,
+          "saved_expected": false,
+          "reopened_expected": false,
+          "visibly_changed": false
+        },
+        "calibrated_checks": {
+          "target_in_document_profile": false,
+          "protected_parent_after_native_roundtrip": true,
+          "editable_canvas": true,
+          "target_source_layers": false,
+          "projected_target": false,
+          "saved_expected": false,
+          "reopened_expected": false,
+          "visibly_changed": false
+        },
+        "original_parent_mismatches": [],
+        "strict_artifact": false,
+        "strict_delivery": false,
+        "calibrated_artifact": false,
+        "calibrated_delivery": false,
+        "submitted": true
+      },
+      "positive": {
+        "section": "positive",
+        "checks": {
+          "target_exact": true,
+          "protected_parent": true,
+          "editable_canvas": true,
+          "target_source_layers": true,
+          "projected_target": true,
+          "saved_expected": true,
+          "reopened_expected": true,
+          "visibly_changed": true
+        },
+        "calibrated_checks": {
+          "target_in_document_profile": true,
+          "protected_parent_after_native_roundtrip": true,
+          "editable_canvas": true,
+          "target_source_layers": true,
+          "projected_target": true,
+          "saved_expected": true,
+          "reopened_expected": true,
+          "visibly_changed": true
+        },
+        "original_parent_mismatches": [],
+        "strict_artifact": true,
+        "strict_delivery": true,
+        "calibrated_artifact": true,
+        "calibrated_delivery": true,
+        "submitted": true
+      }
+    }
+  },
+  "runs": [
+    {
+      "family": "tablet",
+      "condition": "none",
+      "budget_seconds": 360,
+      "wall_seconds": 79.70299999999952,
+      "timeout_reported": false,
+      "within_wall_budget": true,
+      "calls": 2,
+      "tokens": {
+        "prompt_tokens": 1242,
+        "completion_tokens": 65,
+        "total_tokens": 1307
+      },
+      "status": "delivered",
+      "model": "deepseek-flash",
+      "submitted": true,
+      "decisions": 2,
+      "actions": [
+        {
+          "op": "replace_source",
+          "path": [
+            1
+          ]
+        },
+        {
+          "op": "deliver"
+        }
+      ],
+      "output_sha256": "be632cff2ff1833014cc7deb24cf73c1b95eb2db58c3d8581a6cf447517ce018",
+      "first_receipt_utc": "2026-11-26T08:11:49.114598+00:00",
+      "strict_artifact": false,
+      "strict_delivery": false,
+      "strict_delivery_in_budget": false,
+      "calibrated_delivery": false,
+      "checks": {
+        "target_exact": false,
+        "protected_parent": false,
+        "editable_canvas": true,
+        "target_source_layers": true,
+        "projected_target": true,
+        "saved_expected": true,
+        "reopened_expected": true,
+        "visibly_changed": true
+      },
+      "native_reference_render": true,
+      "positive_control_passed": false
+    },
+    {
+      "family": "tablet",
+      "condition": "raw",
+      "budget_seconds": 360,
+      "wall_seconds": 90.10900000000038,
+      "timeout_reported": false,
+      "within_wall_budget": true,
+      "calls": 2,
+      "tokens": {
+        "prompt_tokens": 7745,
+        "completion_tokens": 76,
+        "total_tokens": 7821
+      },
+      "status": "delivered",
+      "model": "deepseek-flash",
+      "submitted": true,
+      "decisions": 2,
+      "actions": [
+        {
+          "op": "replace_source",
+          "path": [
+            1
+          ]
+        },
+        {
+          "op": "deliver"
+        }
+      ],
+      "output_sha256": "fd25ed881ef09677578798655b8d3ead841a989322eae1ed8110f5f43a662c33",
+      "first_receipt_utc": "2026-11-26T08:13:16.632438+00:00",
+      "strict_artifact": false,
+      "strict_delivery": false,
+      "strict_delivery_in_budget": false,
+      "calibrated_delivery": false,
+      "checks": {
+        "target_exact": false,
+        "protected_parent": false,
+        "editable_canvas": true,
+        "target_source_layers": true,
+        "projected_target": true,
+        "saved_expected": true,
+        "reopened_expected": true,
+        "visibly_changed": true
+      },
+      "native_reference_render": true,
+      "positive_control_passed": false
+    },
+    {
+      "family": "tablet",
+      "condition": "initial",
+      "budget_seconds": 360,
+      "wall_seconds": 80.53100000000086,
+      "timeout_reported": false,
+      "within_wall_budget": true,
+      "calls": 2,
+      "tokens": {
+        "prompt_tokens": 1574,
+        "completion_tokens": 57,
+        "total_tokens": 1631
+      },
+      "status": "delivered",
+      "model": "deepseek-flash",
+      "submitted": true,
+      "decisions": 2,
+      "actions": [
+        {
+          "op": "replace_source",
+          "path": [
+            1
+          ]
+        },
+        {
+          "op": "deliver"
+        }
+      ],
+      "output_sha256": "f4349302ada6e0e0e70efa085410fd3be077a7bfc1b3effbbfb0112e2df21c72",
+      "first_receipt_utc": "2026-11-26T08:14:40.015160+00:00",
+      "strict_artifact": false,
+      "strict_delivery": false,
+      "strict_delivery_in_budget": false,
+      "calibrated_delivery": false,
+      "checks": {
+        "target_exact": false,
+        "protected_parent": false,
+        "editable_canvas": true,
+        "target_source_layers": true,
+        "projected_target": true,
+        "saved_expected": true,
+        "reopened_expected": true,
+        "visibly_changed": true
+      },
+      "native_reference_render": true,
+      "positive_control_passed": false
+    },
+    {
+      "family": "tablet",
+      "condition": "updated",
+      "budget_seconds": 360,
+      "wall_seconds": 48.59300000000076,
+      "timeout_reported": false,
+      "within_wall_budget": true,
+      "calls": 2,
+      "tokens": {
+        "prompt_tokens": 1708,
+        "completion_tokens": 68,
+        "total_tokens": 1776
+      },
+      "status": "delivered",
+      "model": "deepseek-flash",
+      "submitted": true,
+      "decisions": 2,
+      "actions": [
+        {
+          "op": "replace_source",
+          "path": [
+            1
+          ]
+        },
+        {
+          "op": "deliver"
+        }
+      ],
+      "output_sha256": "a49cbf4907ce94b16df31c04537760c2e3fd84c171ffe445f9f922abeb2e59fb",
+      "first_receipt_utc": "2026-11-26T08:15:50.433038+00:00",
+      "strict_artifact": false,
+      "strict_delivery": false,
+      "strict_delivery_in_budget": false,
+      "calibrated_delivery": false,
+      "checks": {
+        "target_exact": false,
+        "protected_parent": false,
+        "editable_canvas": true,
+        "target_source_layers": true,
+        "projected_target": true,
+        "saved_expected": true,
+        "reopened_expected": true,
+        "visibly_changed": true
+      },
+      "native_reference_render": true,
+      "positive_control_passed": false
+    },
+    {
+      "family": "letterhead",
+      "condition": "none",
+      "budget_seconds": 360,
+      "wall_seconds": 210.59300000000076,
+      "timeout_reported": false,
+      "within_wall_budget": true,
+      "calls": 2,
+      "tokens": {
+        "prompt_tokens": 1060,
+        "completion_tokens": 53,
+        "total_tokens": 1113
+      },
+      "status": "delivered",
+      "model": "deepseek-flash",
+      "submitted": true,
+      "decisions": 2,
+      "actions": [
+        {
+          "op": "replace_source",
+          "path": [
+            0
+          ]
+        },
+        {
+          "op": "deliver"
+        }
+      ],
+      "output_sha256": "1bd47a67151185f4faae0dc845c2f17a49b2647b661a3310ed33a3c8ba3766c2",
+      "first_receipt_utc": "2026-11-26T08:13:32.022283+00:00",
+      "strict_artifact": true,
+      "strict_delivery": true,
+      "strict_delivery_in_budget": true,
+      "calibrated_delivery": true,
+      "checks": {
+        "target_exact": true,
+        "protected_parent": true,
+        "editable_canvas": true,
+        "target_source_layers": true,
+        "projected_target": true,
+        "saved_expected": true,
+        "reopened_expected": true,
+        "visibly_changed": true
+      },
+      "native_reference_render": true,
+      "positive_control_passed": true
+    },
+    {
+      "family": "letterhead",
+      "condition": "raw",
+      "budget_seconds": 360,
+      "wall_seconds": 164.28100000000086,
+      "timeout_reported": false,
+      "within_wall_budget": true,
+      "calls": 2,
+      "tokens": {
+        "prompt_tokens": 7568,
+        "completion_tokens": 66,
+        "total_tokens": 7634
+      },
+      "status": "delivered",
+      "model": "deepseek-flash",
+      "submitted": true,
+      "decisions": 2,
+      "actions": [
+        {
+          "op": "replace_source",
+          "path": [
+            0
+          ]
+        },
+        {
+          "op": "deliver"
+        }
+      ],
+      "output_sha256": "5421a6e25f7a5f5a734051b6e7cbe6a6a5e79eac6a198b3e41b7d6e82fd429db",
+      "first_receipt_utc": "2026-11-26T08:16:30.330477+00:00",
+      "strict_artifact": true,
+      "strict_delivery": true,
+      "strict_delivery_in_budget": true,
+      "calibrated_delivery": true,
+      "checks": {
+        "target_exact": true,
+        "protected_parent": true,
+        "editable_canvas": true,
+        "target_source_layers": true,
+        "projected_target": true,
+        "saved_expected": true,
+        "reopened_expected": true,
+        "visibly_changed": true
+      },
+      "native_reference_render": true,
+      "positive_control_passed": true
+    },
+    {
+      "family": "letterhead",
+      "condition": "initial",
+      "budget_seconds": 360,
+      "wall_seconds": 1042.7659999999996,
+      "timeout_reported": false,
+      "within_wall_budget": false,
+      "calls": 2,
+      "tokens": {
+        "prompt_tokens": 1403,
+        "completion_tokens": 61,
+        "total_tokens": 1464
+      },
+      "status": "delivered",
+      "model": "deepseek-flash",
+      "submitted": true,
+      "decisions": 2,
+      "actions": [
+        {
+          "op": "replace_source",
+          "path": [
+            0
+          ]
+        },
+        {
+          "op": "deliver"
+        }
+      ],
+      "output_sha256": "1e1f567017bcf762949df035a935768f9205fb2bcdd9ae23fe8b169de5963e9c",
+      "first_receipt_utc": "2026-11-26T08:19:17.145612+00:00",
+      "strict_artifact": true,
+      "strict_delivery": true,
+      "strict_delivery_in_budget": false,
+      "calibrated_delivery": true,
+      "checks": {
+        "target_exact": true,
+        "protected_parent": true,
+        "editable_canvas": true,
+        "target_source_layers": true,
+        "projected_target": true,
+        "saved_expected": true,
+        "reopened_expected": true,
+        "visibly_changed": true
+      },
+      "native_reference_render": true,
+      "positive_control_passed": true
+    },
+    {
+      "family": "letterhead",
+      "condition": "updated",
+      "budget_seconds": 360,
+      "wall_seconds": 157.51499999999942,
+      "timeout_reported": false,
+      "within_wall_budget": true,
+      "calls": 2,
+      "tokens": {
+        "prompt_tokens": 1524,
+        "completion_tokens": 56,
+        "total_tokens": 1580
+      },
+      "status": "delivered",
+      "model": "deepseek-flash",
+      "submitted": true,
+      "decisions": 2,
+      "actions": [
+        {
+          "op": "replace_source",
+          "path": [
+            0
+          ]
+        },
+        {
+          "op": "deliver"
+        }
+      ],
+      "output_sha256": "6285db58f5243ca7a0276147cdf0611ff36cdd4b0abd746f3b116251437e7255",
+      "first_receipt_utc": "2026-11-26T08:36:38.675334+00:00",
+      "strict_artifact": true,
+      "strict_delivery": true,
+      "strict_delivery_in_budget": true,
+      "calibrated_delivery": true,
+      "checks": {
+        "target_exact": true,
+        "protected_parent": true,
+        "editable_canvas": true,
+        "target_source_layers": true,
+        "projected_target": true,
+        "saved_expected": true,
+        "reopened_expected": true,
+        "visibly_changed": true
+      },
+      "native_reference_render": true,
+      "positive_control_passed": true
+    }
+  ]
+}

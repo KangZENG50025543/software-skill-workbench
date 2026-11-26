@@ -1,0 +1,22 @@
+[
+  {
+    "after_step": 3,
+    "observed": {
+      "scored_values_match": false,
+      "workbook_saved_and_reopened": true,
+      "requested_fill_present_across_E2_E9": false,
+      "zero_format_set_across_E2_E9": false,
+      "target_values_are_formulas": false
+    }
+  },
+  {
+    "after_step": 6,
+    "observed": {
+      "scored_values_match": true,
+      "workbook_saved_and_reopened": true,
+      "requested_fill_present_across_E2_E9": true,
+      "zero_format_set_across_E2_E9": true,
+      "target_values_are_formulas": false
+    }
+  }
+]

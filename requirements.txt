@@ -1,0 +1,2 @@
+-r photopea/requirements.txt
+-r calc/requirements.txt

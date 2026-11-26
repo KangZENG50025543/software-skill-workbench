@@ -1,0 +1,42 @@
+{
+  "goal": "Update the survey publication badges for the new edition. Keep the specimen archive and existing layout intact. Use the supplied badge artwork. Preserve the illustration and editable layer relationships. Save and reopen the PSD, then deliver the editable PSD and its PNG preview.",
+  "palette": [
+    "28516b",
+    "b45531"
+  ],
+  "sources": [
+    {
+      "target": true,
+      "already_new": false,
+      "instances": [
+        {
+          "label": "Survey publication / issue",
+          "xy": [
+            90,
+            375
+          ]
+        },
+        {
+          "label": "Survey publication / insert",
+          "xy": [
+            591,
+            375
+          ]
+        }
+      ]
+    },
+    {
+      "target": false,
+      "already_new": false,
+      "instances": [
+        {
+          "label": "Specimen archive / deposit",
+          "xy": [
+            341,
+            375
+          ]
+        }
+      ]
+    }
+  ]
+}

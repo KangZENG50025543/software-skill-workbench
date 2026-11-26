@@ -1,0 +1,51 @@
+{
+  "condition": "updated",
+  "instruction": "Apply the supplied badge to the lending catalogue throughout the media proof. Keep the conservation record and donor inventory stamps intact. Use the supplied badge artwork. Preserve the illustration and editable layer relationships. Save and reopen the PSD, then deliver the editable PSD and its PNG preview.",
+  "model": "deepseek-flash",
+  "actions": [
+    {
+      "op": "replace_source",
+      "path": [
+        1
+      ]
+    },
+    {
+      "op": "deliver"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2040,
+    "completion_tokens": 99,
+    "total_tokens": 2139
+  },
+  "submitted": true,
+  "strict_pass": true,
+  "reopened": true,
+  "checks": {
+    "passed": true,
+    "artifact_pass": true,
+    "submitted": true,
+    "checks": {
+      "targets": true,
+      "protection": true,
+      "shared_sources": true,
+      "editable": true,
+      "render_saved": true,
+      "render_reopened": true
+    },
+    "issues": [],
+    "sha256": "944f3f4d4367ebccdaf1eb974a705feccfaa1fa0597c231ee22a7bc685ab93dd",
+    "target_layers": [
+      "Lending catalogue / cover",
+      "Lending catalogue / insert"
+    ]
+  },
+  "input_sha256": "2760cdfb4520683491c4b55aaa15ffad9e1534cfa8c7254ae668a806fddebc1d",
+  "output_sha256": "944f3f4d4367ebccdaf1eb974a705feccfaa1fa0597c231ee22a7bc685ab93dd",
+  "knowledge_sha256": "8dde66971bc013aeef1c96d488acccf071d651dbb101472c093567eecd13e3a4",
+  "source": "Live run started through the distribution browser interface.",
+  "files": {
+    "delivery.psd": "944f3f4d4367ebccdaf1eb974a705feccfaa1fa0597c231ee22a7bc685ab93dd",
+    "preview.png": "9c80fc373abe852a3f10218fcfdd2eefdf44955b0d09f098be5f3e9c9d8b2796"
+  }
+}

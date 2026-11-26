@@ -1,0 +1,29 @@
+{
+  "goal": "Update the botanical publication's badge wherever it appears in this proof sheet. Use the supplied badge artwork. Preserve the illustration and editable layer relationships. Save and reopen the PSD, then deliver the editable PSD and its PNG preview.",
+  "palette": [
+    "244c42",
+    "866137"
+  ],
+  "sources": [
+    {
+      "target": true,
+      "already_new": false,
+      "instances": [
+        {
+          "label": "Publication / front seal",
+          "xy": [
+            495,
+            377
+          ]
+        },
+        {
+          "label": "Publication / imprint",
+          "xy": [
+            185,
+            377
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Pillow>=10.4,<13
+psd-tools[composite]==1.26.1
+psutil>=5.9,<8
+websocket-client>=1.8,<2
+

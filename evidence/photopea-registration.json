@@ -1,0 +1,57 @@
+{
+  "cases": {
+    "tablet": {
+      "source_url": "https://graphicburger.com/photo-mockups-iphone-ipad-macbook/",
+      "source_file": "Photo-MockUps-iPhone-iPad-MacBook/ipad.psd",
+      "source_sha256": "5b02264f2564e5f1fc9525529253292bcbcce47ec3db12b0062bb22db5cd638d",
+      "canvas": [
+        5616,
+        3744
+      ],
+      "target_layer": "PROJECT HOLDER",
+      "embedded_size": [
+        2048,
+        1536
+      ],
+      "artwork_source": "materials/packs/transfer/public/start.png",
+      "artwork_sha256": "72045ddfabf08c968128073d37949fd53123064dda6478f03f0a0969952a87ed",
+      "replacement_sha256": "981181b0bbdc5548e21e6cd35c59c0f7ef3655624f03811d7b41d7da0935cedf",
+      "instruction": "Set the tablet screen to the supplied artwork. Preserve the device scene, its reflections, filters, and the existing screen placement. Deliver the editable PSD and a preview from the reopened file."
+    },
+    "letterhead": {
+      "source_url": "https://graphicburger.com/a4-paper-psd-mockup/",
+      "source_file": "A4-Paper-PSD-MockUp/A4 Paper PSD MockUp.psd",
+      "source_sha256": "cc5a07a456baa1fbd215d8715678e52fcb283b4ab493f7d27c27078782507c13",
+      "canvas": [
+        3000,
+        2246
+      ],
+      "target_layer": "Your design here (double-click on the layer thumbnail)",
+      "embedded_size": [
+        2480,
+        3508
+      ],
+      "artwork_source": "materials/packs/transfer/public/start.png",
+      "artwork_sha256": "72045ddfabf08c968128073d37949fd53123064dda6478f03f0a0969952a87ed",
+      "replacement_sha256": "67f7f3977e9571ea04ab000af04d60855dacbb01f1921357030e39628a1624be",
+      "instruction": "Use the supplied artwork as the design printed on the A4 sheet. Keep the background, paper placement, and other editable layers as supplied. Deliver the editable PSD and a preview from the reopened file."
+    }
+  },
+  "conditions": [
+    "none",
+    "raw",
+    "initial",
+    "updated"
+  ],
+  "knowledge": {
+    "none": "fed7d07719f2118998e07d223368ace5e1adb9af7d8ca04ad0f59aa2aa5bbd31",
+    "raw": "e6203bfa763ceaaa7aab665b5343ad9788668669ea582e6d8b008643ff99ce89",
+    "initial": "4ad50d3894fa4494395615fc7f23195e36b007177893dbbb46d34b3987231c33",
+    "updated": "8dde66971bc013aeef1c96d488acccf071d651dbb101472c093567eecd13e3a4"
+  },
+  "distribution": "Study files are local. Original PSDs and derivative PSDs/previews are excluded from the installable bundle.",
+  "study_input": "Each case is a newly composed request on an externally authored source file. The artwork is project-supplied.",
+  "protocol": "One fresh model session per file and condition. Same model, seed 113, temperature 0.2, and 5 decisions. No gold, sibling runs or calibration outputs enter the model context.",
+  "oracle": "A fixed-label native reference edit and a no-edit round trip are evaluator-only. Compare exact saved and reopened render, target embedded RGBA, placement, nested layer signatures and protected layer pixels. Separately report template changes seen in the no-edit round trip.",
+  "counters": "Each registered case has four assigned conditions. Report blocked/failed actions and explicit delivery separately; do not impute unrun conditions."
+}

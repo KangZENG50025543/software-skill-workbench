@@ -1,0 +1,29 @@
+{
+  "condition": "updated",
+  "instruction": "In the Runs sheet, enter a SUM formula in B6 that totals the four response counts in B2:B5. Preserve the original labels and counts, then submit the workbook.",
+  "submitted": true,
+  "reopened": true,
+  "business_pass": true,
+  "assessment": "registered sample",
+  "native_readback": {
+    "reopened": true,
+    "sheets": [
+      {
+        "sheet": "Runs",
+        "rows": 6,
+        "columns": 2
+      }
+    ],
+    "input_sha256": "c82865192be54ced7a9164bfb07bd8a63e18029380cec3a345ab300aa5c4cc45",
+    "native_output_sha256": "3c65462f5f1b1845fd5c6d5df5e46293f3d646829767fa283548d77252413f51"
+  },
+  "source_sha256": "09adeed7266d665169d8cc19002e7c7371df14e2aa9ae1f6412d01a5358191ae",
+  "output_sha256": "40ead63a786e352a38a09d167df0a2aa536aa60cd4e4275e0bbc7c3830d273b6",
+  "experience_sha256": "7ba691c5d1f2600ab6381974b23c47bd19706aa4fb614e1c6fa02a46c4290013",
+  "successful_responses": 3,
+  "tokens": 2298,
+  "source": "Live run started through the distribution browser interface.",
+  "files": {
+    "submitted.xlsx": "40ead63a786e352a38a09d167df0a2aa536aa60cd4e4275e0bbc7c3830d273b6"
+  }
+}

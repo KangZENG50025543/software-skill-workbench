@@ -1,0 +1,24 @@
+{
+  "initial_source": "SpreadsheetBench 18935, project developer demonstration",
+  "update_source": "SpreadsheetBench 48620, second developer demonstration and observed feedback",
+  "knowledge_generation": "previous S22 DeepSeek Flash source runs; initial sees source 1; revision sees the initial skill and the second development experience",
+  "raw": "The full two project demonstration records in their order, without the earlier generated note. Includes public task text and original actions.",
+  "source_receipts": [
+    "91bc83bb669d8891a612f6eca8d7ef9c68306e2236bbfb16eb1c21fb2d9f2ced",
+    "d5a92cd829c3a888394d48052df63021c263df167f8e57adad2192b86857ba79"
+  ],
+  "materials_sha256": {
+    "initial": "19b9f062a79d256125d4cbf56ec576f4926f62c448609a034fa0eec483ccf344",
+    "none": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "raw": "dbc934a7bc23a71d00ca970bbfa33edcd3e663e7791fd6f86a90e04703904926",
+    "updated": "7ba691c5d1f2600ab6381974b23c47bd19706aa4fb614e1c6fa02a46c4290013"
+  },
+  "data_attribution": {
+    "creators": "SpreadsheetBench authors",
+    "dataset": "SpreadsheetBench",
+    "source": "https://huggingface.co/datasets/KAKA22/SpreadsheetBench",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "materials/raw.txt contains original task text and project-recorded spreadsheet actions and feedback for 18935 and 48620 in compact JSON. Derived raw experience and its displayed excerpts are offered under CC BY-SA 4.0."
+  }
+}

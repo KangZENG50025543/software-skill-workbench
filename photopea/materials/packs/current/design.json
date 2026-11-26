@@ -1,0 +1,42 @@
+{
+  "goal": "Ensure the atlas edition seals match the supplied badge in both the index and the main plate. Keep the teaching archive stamp and the illustration as supplied. Use the supplied badge artwork. Preserve the illustration and editable layer relationships. Save and reopen the PSD, then deliver the editable PSD and its PNG preview.",
+  "palette": [
+    "633c50",
+    "365d72"
+  ],
+  "sources": [
+    {
+      "target": false,
+      "already_new": false,
+      "instances": [
+        {
+          "label": "Teaching archive / filing stamp",
+          "xy": [
+            550,
+            383
+          ]
+        }
+      ]
+    },
+    {
+      "target": true,
+      "already_new": true,
+      "instances": [
+        {
+          "label": "Atlas edition / index seal",
+          "xy": [
+            302,
+            383
+          ]
+        },
+        {
+          "label": "Atlas edition / plate seal",
+          "xy": [
+            52,
+            383
+          ]
+        }
+      ]
+    }
+  ]
+}

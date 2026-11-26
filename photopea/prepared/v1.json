@@ -1,0 +1,24 @@
+{
+  "version": "v1",
+  "title": "在 Photopea 中通过共享智能对象源更新多处徽章",
+  "text": "1. 打开校样 PSD，确认两个徽章图层（Publication / imprint 与 Publication / front seal）均为智能对象，且共享同一嵌入源 S1。\n2. 双击任一徽章智能对象的缩略图，打开其源文档。\n3. 在源文档中用提供的徽章图稿替换原有内容，保存源文档。\n4. 关闭源文档标签页，返回主校样文档；两个同源实例会同步显示新徽章，并各自保留原有位置与变换。\n5. 确认插图图层（Illustration and proof layout）与图层关系未被改动。\n6. 保存 PSD，重新打开以验证可编辑性，然后交付 PSD 及其 PNG 预览。",
+  "sha256": "f46a1767079d805720c3b8b5a1cbb91d406782aa5a10395be44adb3172200d9f",
+  "receipt": {
+    "response_id": "c0e0c8b8-4832-48b2-a6ef-0569fde38bfa",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1357,
+      "completion_tokens": 185,
+      "total_tokens": 1542,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1357
+    },
+    "request_sha256": "5492fdb5c03225f7d6305c07269931cb8b3ddca7b461cedd9a1fe9a4419b770c",
+    "receipt_path": "requests/v1/receipt.json"
+  },
+  "source_evidence_sha256": "3b217322a6decff09b70436df61a656a0eae503762250fe2c7399d9a8140608c",
+  "created_utc": "2026-11-24T10:05:33.414908+00:00"
+}

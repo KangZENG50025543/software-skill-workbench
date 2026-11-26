@@ -1,0 +1,424 @@
+{
+  "experience": {
+    "task": "Update the survey publication badges for the new edition. Keep the specimen archive and existing layout intact. Use the supplied badge artwork. Preserve the illustration and editable layer relationships. Save and reopen the PSD, then deliver the editable PSD and its PNG preview.",
+    "initial_observation": {
+      "width": 800,
+      "height": 451,
+      "replacement_pixel_sha256": "f3f15d4c9f441565be76c6271f09d73db06308b9ddcfa592309dc6706e4c8331",
+      "replacement_size": [
+        44,
+        44
+      ],
+      "layers": [
+        {
+          "path": [
+            0
+          ],
+          "name": "Specimen archive / deposit",
+          "parents": [],
+          "kind": "smartobject",
+          "visible": true,
+          "bounds": [
+            341,
+            375,
+            385,
+            419
+          ],
+          "embedded": "S1",
+          "matches_replacement": false,
+          "child_sha256": "9d186bc4419ccd228d13e82ed057b29dbb384c9f0e32caa583d83ea9e7c0e593",
+          "child_size": [
+            44,
+            44
+          ]
+        },
+        {
+          "path": [
+            1
+          ],
+          "name": "Survey publication / insert",
+          "parents": [],
+          "kind": "smartobject",
+          "visible": true,
+          "bounds": [
+            591,
+            375,
+            635,
+            419
+          ],
+          "embedded": "S2",
+          "matches_replacement": false,
+          "child_sha256": "9d186bc4419ccd228d13e82ed057b29dbb384c9f0e32caa583d83ea9e7c0e593",
+          "child_size": [
+            44,
+            44
+          ]
+        },
+        {
+          "path": [
+            2
+          ],
+          "name": "Survey publication / issue",
+          "parents": [],
+          "kind": "smartobject",
+          "visible": true,
+          "bounds": [
+            90,
+            375,
+            134,
+            419
+          ],
+          "embedded": "S2",
+          "matches_replacement": false,
+          "child_sha256": "9d186bc4419ccd228d13e82ed057b29dbb384c9f0e32caa583d83ea9e7c0e593",
+          "child_size": [
+            44,
+            44
+          ]
+        },
+        {
+          "path": [
+            3
+          ],
+          "name": "Illustration and proof layout",
+          "parents": [],
+          "kind": "pixel",
+          "visible": true,
+          "bounds": [
+            0,
+            0,
+            800,
+            451
+          ]
+        }
+      ]
+    },
+    "history": [
+      {
+        "turn": 1,
+        "action": {
+          "op": "replace_source",
+          "path": [
+            0
+          ]
+        },
+        "reason": "替换共享嵌入源 S1，使所有同源徽章同步更新",
+        "after": {
+          "width": 800,
+          "height": 451,
+          "replacement_pixel_sha256": "f3f15d4c9f441565be76c6271f09d73db06308b9ddcfa592309dc6706e4c8331",
+          "replacement_size": [
+            44,
+            44
+          ],
+          "layers": [
+            {
+              "path": [
+                0
+              ],
+              "name": "Specimen archive / deposit",
+              "parents": [],
+              "kind": "smartobject",
+              "visible": true,
+              "bounds": [
+                341,
+                375,
+                385,
+                419
+              ],
+              "embedded": "S1",
+              "matches_replacement": true,
+              "child_sha256": "f3f15d4c9f441565be76c6271f09d73db06308b9ddcfa592309dc6706e4c8331",
+              "child_size": [
+                44,
+                44
+              ]
+            },
+            {
+              "path": [
+                1
+              ],
+              "name": "Survey publication / insert",
+              "parents": [],
+              "kind": "smartobject",
+              "visible": true,
+              "bounds": [
+                591,
+                375,
+                635,
+                419
+              ],
+              "embedded": "S2",
+              "matches_replacement": false,
+              "child_sha256": "9d186bc4419ccd228d13e82ed057b29dbb384c9f0e32caa583d83ea9e7c0e593",
+              "child_size": [
+                44,
+                44
+              ]
+            },
+            {
+              "path": [
+                2
+              ],
+              "name": "Survey publication / issue",
+              "parents": [],
+              "kind": "smartobject",
+              "visible": true,
+              "bounds": [
+                90,
+                375,
+                134,
+                419
+              ],
+              "embedded": "S2",
+              "matches_replacement": false,
+              "child_sha256": "9d186bc4419ccd228d13e82ed057b29dbb384c9f0e32caa583d83ea9e7c0e593",
+              "child_size": [
+                44,
+                44
+              ]
+            },
+            {
+              "path": [
+                3
+              ],
+              "name": "Illustration and proof layout",
+              "parents": [],
+              "kind": "pixel",
+              "visible": true,
+              "bounds": [
+                0,
+                0,
+                800,
+                451
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "turn": 2,
+        "action": {
+          "op": "replace_source",
+          "path": [
+            1
+          ]
+        },
+        "reason": "替换共享嵌入源 S2，使两个 Survey publication 徽章同步更新为新图稿",
+        "after": {
+          "width": 800,
+          "height": 451,
+          "replacement_pixel_sha256": "f3f15d4c9f441565be76c6271f09d73db06308b9ddcfa592309dc6706e4c8331",
+          "replacement_size": [
+            44,
+            44
+          ],
+          "layers": [
+            {
+              "path": [
+                0
+              ],
+              "name": "Specimen archive / deposit",
+              "parents": [],
+              "kind": "smartobject",
+              "visible": true,
+              "bounds": [
+                341,
+                375,
+                385,
+                419
+              ],
+              "embedded": "S1",
+              "matches_replacement": true,
+              "child_sha256": "f3f15d4c9f441565be76c6271f09d73db06308b9ddcfa592309dc6706e4c8331",
+              "child_size": [
+                44,
+                44
+              ]
+            },
+            {
+              "path": [
+                1
+              ],
+              "name": "Survey publication / insert",
+              "parents": [],
+              "kind": "smartobject",
+              "visible": true,
+              "bounds": [
+                591,
+                375,
+                635,
+                419
+              ],
+              "embedded": "S2",
+              "matches_replacement": true,
+              "child_sha256": "f3f15d4c9f441565be76c6271f09d73db06308b9ddcfa592309dc6706e4c8331",
+              "child_size": [
+                44,
+                44
+              ]
+            },
+            {
+              "path": [
+                2
+              ],
+              "name": "Survey publication / issue",
+              "parents": [],
+              "kind": "smartobject",
+              "visible": true,
+              "bounds": [
+                90,
+                375,
+                134,
+                419
+              ],
+              "embedded": "S2",
+              "matches_replacement": true,
+              "child_sha256": "f3f15d4c9f441565be76c6271f09d73db06308b9ddcfa592309dc6706e4c8331",
+              "child_size": [
+                44,
+                44
+              ]
+            },
+            {
+              "path": [
+                3
+              ],
+              "name": "Illustration and proof layout",
+              "parents": [],
+              "kind": "pixel",
+              "visible": true,
+              "bounds": [
+                0,
+                0,
+                800,
+                451
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "turn": 3,
+        "action": {
+          "op": "deliver"
+        },
+        "reason": "所有徽章嵌入源均已匹配新图稿，布局与插图图层保持不变，可保存并交付。",
+        "after": {
+          "width": 800,
+          "height": 451,
+          "replacement_pixel_sha256": "f3f15d4c9f441565be76c6271f09d73db06308b9ddcfa592309dc6706e4c8331",
+          "replacement_size": [
+            44,
+            44
+          ],
+          "layers": [
+            {
+              "path": [
+                0
+              ],
+              "name": "Specimen archive / deposit",
+              "parents": [],
+              "kind": "smartobject",
+              "visible": true,
+              "bounds": [
+                341,
+                375,
+                385,
+                419
+              ],
+              "embedded": "S1",
+              "matches_replacement": true,
+              "child_sha256": "f3f15d4c9f441565be76c6271f09d73db06308b9ddcfa592309dc6706e4c8331",
+              "child_size": [
+                44,
+                44
+              ]
+            },
+            {
+              "path": [
+                1
+              ],
+              "name": "Survey publication / insert",
+              "parents": [],
+              "kind": "smartobject",
+              "visible": true,
+              "bounds": [
+                591,
+                375,
+                635,
+                419
+              ],
+              "embedded": "S2",
+              "matches_replacement": true,
+              "child_sha256": "f3f15d4c9f441565be76c6271f09d73db06308b9ddcfa592309dc6706e4c8331",
+              "child_size": [
+                44,
+                44
+              ]
+            },
+            {
+              "path": [
+                2
+              ],
+              "name": "Survey publication / issue",
+              "parents": [],
+              "kind": "smartobject",
+              "visible": true,
+              "bounds": [
+                90,
+                375,
+                134,
+                419
+              ],
+              "embedded": "S2",
+              "matches_replacement": true,
+              "child_sha256": "f3f15d4c9f441565be76c6271f09d73db06308b9ddcfa592309dc6706e4c8331",
+              "child_size": [
+                44,
+                44
+              ]
+            },
+            {
+              "path": [
+                3
+              ],
+              "name": "Illustration and proof layout",
+              "parents": [],
+              "kind": "pixel",
+              "visible": true,
+              "bounds": [
+                0,
+                0,
+                800,
+                451
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "submitted": true,
+    "artifact_pass": false
+  },
+  "development_checks": {
+    "checks": {
+      "targets": true,
+      "protection": false,
+      "shared_sources": true,
+      "editable": true,
+      "render_saved": false,
+      "render_reopened": false
+    },
+    "issues": [
+      "protected_pixels:Specimen archive / deposit",
+      "protected_editable_structure:Specimen archive / deposit",
+      "preview:saved",
+      "preview:reopened"
+    ],
+    "artifact_pass": false,
+    "submitted": true
+  },
+  "correction": "# Editor's correction for the feedback exercise\n\nOnly the survey publication is changing its badge. Keep the specimen archive exactly as supplied, even when its stamp looks like the old publication badge. In the revised layout, check the publication copies against the supplied artwork and check the archive against its starting appearance.\n\n这条编辑意见是反馈练习预先写定的用户说明。它对应 survey proof 中的发布图章与馆藏图章，可在第一次尝试后交给学习模块。",
+  "correction_source": "registered editorial feedback for the practice document"
+}

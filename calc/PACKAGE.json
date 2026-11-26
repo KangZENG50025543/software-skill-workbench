@@ -1,0 +1,39 @@
+{
+  "files": [
+    "PACKAGE.json",
+    "README.md",
+    "requirements.txt",
+    "run.py",
+    "native.py",
+    "example.xlsx",
+    "materials/none.txt",
+    "materials/raw.txt",
+    "materials/initial.txt",
+    "materials/updated.txt",
+    "materials/provenance.json",
+    "materials/feedback.json",
+    "example-evidence/submitted.xlsx",
+    "example-evidence/result.json"
+  ],
+  "python_requirements": [
+    "openpyxl==3.1.5",
+    "lxml==6.0.2"
+  ],
+  "system_requirements": [
+    "LibreOffice Calc with headless xlsx conversion support"
+  ],
+  "secret_environment": [
+    "SILICONFLOW_API_KEY"
+  ],
+  "optional_environment": [
+    "SOFFICE_PATH"
+  ],
+  "example": "example.xlsx",
+  "instruction": "In the Runs sheet, enter a SUM formula in B6 that totals the four response counts in B2:B5. Preserve the original labels and counts, then submit the workbook.",
+  "materials": {
+    "initial": "materials/initial.txt",
+    "raw": "materials/raw.txt",
+    "updated": "materials/updated.txt",
+    "feedback": "materials/feedback.json"
+  }
+}

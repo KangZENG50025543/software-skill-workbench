@@ -1,0 +1,48 @@
+{
+  "scope": "Separate live public SUM smoke; excluded from the paired 8 jobs.",
+  "condition": "updated",
+  "instruction": "In the Runs sheet, enter a SUM formula in B6 that totals the four response counts in B2:B5. Preserve the original labels and counts, then submit the workbook.",
+  "business_pass": true,
+  "submitted": true,
+  "reopened": true,
+  "native_readback": {
+    "reopened": true,
+    "sheets": [
+      {
+        "sheet": "Runs",
+        "rows": 6,
+        "columns": 2
+      }
+    ],
+    "input_sha256": "c82865192be54ced7a9164bfb07bd8a63e18029380cec3a345ab300aa5c4cc45",
+    "native_output_sha256": "d81a2f3b62d3a6fc011c1e5b51cfd649f1d84bab9d9e6fcea93a7b16b686f8d9"
+  },
+  "source_sha256": "09adeed7266d665169d8cc19002e7c7371df14e2aa9ae1f6412d01a5358191ae",
+  "output_sha256": "40ead63a786e352a38a09d167df0a2aa536aa60cd4e4275e0bbc7c3830d273b6",
+  "finished_utc": "2026-11-26T08:10:42.586186+00:00",
+  "formula": "=SUM(B2:B5)",
+  "cached_result": 25,
+  "actions": [
+    {
+      "op": "inspect",
+      "sheet": "Runs",
+      "range": "A1:B6"
+    },
+    {
+      "op": "write",
+      "sheet": "Runs",
+      "cells": {
+        "B6": "=SUM(B2:B5)"
+      }
+    },
+    {
+      "op": "submit"
+    }
+  ],
+  "provider_responses": 3,
+  "input_tokens": 2254,
+  "output_tokens": 44,
+  "total_tokens": 2298,
+  "estimated_cny": "0.00243",
+  "billed_cny": null
+}

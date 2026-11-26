@@ -1,0 +1,55 @@
+{
+  "goal": "Apply the supplied badge to the lending catalogue throughout the media proof. Keep the conservation record and donor inventory stamps intact. Use the supplied badge artwork. Preserve the illustration and editable layer relationships. Save and reopen the PSD, then deliver the editable PSD and its PNG preview.",
+  "palette": [
+    "4b5054",
+    "827237"
+  ],
+  "sources": [
+    {
+      "target": false,
+      "already_new": false,
+      "instances": [
+        {
+          "label": "Conservation record / signoff",
+          "xy": [
+            38,
+            369
+          ]
+        }
+      ]
+    },
+    {
+      "target": true,
+      "already_new": false,
+      "instances": [
+        {
+          "label": "Lending catalogue / insert",
+          "xy": [
+            264,
+            433
+          ]
+        },
+        {
+          "label": "Lending catalogue / cover",
+          "xy": [
+            264,
+            369
+          ]
+        }
+      ]
+    },
+    {
+      "target": false,
+      "already_new": false,
+      "instances": [
+        {
+          "label": "Donor inventory / receipt",
+          "xy": [
+            523,
+            369
+          ]
+        }
+      ]
+    }
+  ]
+}

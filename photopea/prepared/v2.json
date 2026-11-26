@@ -1,0 +1,24 @@
+{
+  "version": "v2",
+  "title": "Photopea 智能对象徽章替换（限定目标、保护馆藏）",
+  "text": "1. 打开校样 PSD，先阅读编辑说明，明确只有发布类徽章需更新，馆藏类徽章必须保持原样。\n2. 检查图层：确认发布徽章为智能对象且共享同一嵌入源，馆藏徽章为独立智能对象（即使外观与旧发布徽章相同也不得改动）。\n3. 记录馆藏徽章的初始外观（像素与结构）作为保护基准，并确认插图/版式图层及其图层关系。\n4. 仅双击发布徽章智能对象缩略图打开其源文档，用提供的徽章图稿替换内容并保存源文档。\n5. 关闭源文档返回主文档，确认所有同源发布实例同步更新且各自保留位置与变换。\n6. 核对馆藏徽章像素与可编辑结构未变，插图与版式图层关系未变。\n7. 保存 PSD，重新打开验证可编辑性与渲染结果。\n8. 交付可编辑 PSD 及其 PNG 预览。",
+  "sha256": "8af9afd3a1c61ad00b794ffdfd621413c76df3e46d07a5c48fe0147e62caed3a",
+  "receipt": {
+    "response_id": "d00217cb-a154-4fea-8f2e-8920ca568d35",
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 2254,
+      "completion_tokens": 252,
+      "total_tokens": 2506,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2254
+    },
+    "request_sha256": "c001e41cd620fd35a6a4d186eece9ed819f78ae95151d7e04056dd04b8bd65a3",
+    "receipt_path": "requests/v2/receipt.json"
+  },
+  "source_evidence_sha256": "0d55fc9233ee56e165f151e63f9bb195713257a8ec55b2a5a151977c45e3bcac",
+  "created_utc": "2026-11-24T10:05:42.676294+00:00"
+}

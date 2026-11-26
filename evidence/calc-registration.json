@@ -1,0 +1,156 @@
+{
+  "frozen_utc": "2026-11-26T08:07:59.610487+00:00",
+  "task_count": 2,
+  "rows": [
+    {
+      "case": "147-48",
+      "version": "Verified400",
+      "instruction": "I want to create a macro or transpose data similar to how I manually transposed data from Column A to Column C onwards. The data I've shown is a trimmed version, whereas the actual file is much longer. However, when I tried the macro provided by a forum user, it resulted in a 'run time error 7 out of memory'. After an adjustment was suggested to the macro code, it worked correctly.",
+      "sha256": "aed619af8cc64f6d58ae0d1a049f036c0353b1c69614d57e4eb3ce1862b0c9ea",
+      "requested": 18,
+      "controls": [
+        {
+          "variant": "unchanged",
+          "requested": 18,
+          "correct": 5,
+          "protected": true,
+          "protected_violations": [],
+          "native_reopened": true,
+          "submitted": true,
+          "strict_pass": false
+        },
+        {
+          "variant": "correct",
+          "requested": 18,
+          "correct": 18,
+          "protected": true,
+          "protected_violations": [],
+          "native_reopened": true,
+          "submitted": true,
+          "strict_pass": true
+        },
+        {
+          "variant": "protected_corruption",
+          "requested": 18,
+          "correct": 18,
+          "protected": false,
+          "protected_violations": [
+            [
+              "Sheet1",
+              "A1"
+            ]
+          ],
+          "native_reopened": true,
+          "submitted": true,
+          "strict_pass": false
+        },
+        {
+          "variant": "no_submit",
+          "requested": 18,
+          "correct": 18,
+          "protected": true,
+          "protected_violations": [],
+          "native_reopened": true,
+          "submitted": false,
+          "strict_pass": false
+        }
+      ]
+    },
+    {
+      "case": "440-24",
+      "version": "Verified400",
+      "instruction": "How can I automatically replace the data in the same cell with expanded values in Excel, so that the values in column B become the same as the corresponding values in column H, with the new expanded values overwriting the existing values in column B?",
+      "sha256": "f2ae03b5b0f2d9d2c58cfdfd886e92c2e6561af4e4d49ec7d67036476da27a2c",
+      "requested": 20,
+      "controls": [
+        {
+          "variant": "unchanged",
+          "requested": 20,
+          "correct": 0,
+          "protected": true,
+          "protected_violations": [],
+          "native_reopened": true,
+          "submitted": true,
+          "strict_pass": false
+        },
+        {
+          "variant": "correct",
+          "requested": 20,
+          "correct": 20,
+          "protected": true,
+          "protected_violations": [],
+          "native_reopened": true,
+          "submitted": true,
+          "strict_pass": true
+        },
+        {
+          "variant": "protected_corruption",
+          "requested": 20,
+          "correct": 20,
+          "protected": false,
+          "protected_violations": [
+            [
+              "Sheet1",
+              "A1"
+            ]
+          ],
+          "native_reopened": true,
+          "submitted": true,
+          "strict_pass": false
+        },
+        {
+          "variant": "no_submit",
+          "requested": 20,
+          "correct": 20,
+          "protected": true,
+          "protected_violations": [],
+          "native_reopened": true,
+          "submitted": false,
+          "strict_pass": false
+        }
+      ]
+    }
+  ],
+  "selection_audit": {
+    "tested": [
+      "147-48",
+      "440-24"
+    ],
+    "unselected": {
+      "3911": "ambiguous output and >40 target cells",
+      "108-24": "macro-specific output",
+      "524-31": "53 rows and unclear dynamic handoff",
+      "577-40": "structural row deletion"
+    },
+    "extra_peek": "84-40 workbook was inspected in the same pretrial batch; it was below the two eligible selections"
+  },
+  "metadata_source": {
+    "member": "spreadsheetbench_verified_400/dataset.json",
+    "metadata_sha256": "bcecaa89a005bd4e3bbe98da150a86e8062c27f262e575d5e47bd9861b3525e7",
+    "archive_sha256_from_s41": "10ef893dd29cb13ab97143ea787e68cdc9574a13873ab9a54e50b31dc03fc949"
+  },
+  "model": "Qwen/Qwen3-VL-32B-Instruct",
+  "turn_limit": 8,
+  "temperature": 0,
+  "completion_limit_per_call": 1500,
+  "http_timeout_seconds": 100,
+  "arm_jobs": 8,
+  "paid_repeats": 0,
+  "grading": "Fixed independent deterministic scorer; grader inputs contain case identity, original, candidate, native readback, submit flag only. No arm labels.",
+  "endpoint": "SiliconFlow CN chat completions",
+  "hashes": {
+    "run.py": "9f1f39d337bd656effcfa949bbe250fbf8eac8abe126afc23169604251e3c78e",
+    "native.py": "cf7093b5e3a3de50fe614d24bfb60e9d977fa9470b35703fe9c0e142644638d0",
+    "materials/raw.txt": "dbc934a7bc23a71d00ca970bbfa33edcd3e663e7791fd6f86a90e04703904926",
+    "materials/none.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "materials/initial.txt": "19b9f062a79d256125d4cbf56ec576f4926f62c448609a034fa0eec483ccf344",
+    "materials/updated.txt": "7ba691c5d1f2600ab6381974b23c47bd19706aa4fb614e1c6fa02a46c4290013",
+    "study/SELECTION.md": "2a1e1f9c7cc13e0b8f0c4934f2c9293becd86617facde0dcd516ff50a82c9f2f",
+    "study/frame.json": "c741949707990371c3ec5a01405bcad92441b7be6ec3370fd8c770532b84b721",
+    "study/judge.py": "ef89e1fc506ed763c21b662cb851ae4ff3e954ac939884052d2cd2182e8b3998",
+    "study/project_bridge.py": "d4e742c6d36821786af0913ce969305ebda144e7e4972cc5e627991052be7488",
+    "study/trial.py": "ffc2b8f089190aeda01d8382fb525e92b554426506f6e00bb452a67430fa3503"
+  },
+  "input_manifest_sha256": "84fc5fc345940acb44c1e7a1fce7d7d4169eb4b3f2403e7808db89b350d8dee6",
+  "arm_order_sha256": "95a815e2c45a7b72674d94b78be24b675f25493c28549333251b66fa29028f99"
+}

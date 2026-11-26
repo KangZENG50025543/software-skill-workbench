@@ -1,0 +1,25 @@
+{
+  "scope": "Prior local research trees outside the current release, excluding dependency folders and browser profiles. Ordinary PSD/PSB files and first-level ZIP members. This does not establish absence of model pretraining exposure or variants.",
+  "inputs": [
+    {
+      "filename": "ipad.psd",
+      "bytes": 4123745,
+      "sha256": "5b02264f2564e5f1fc9525529253292bcbcce47ec3db12b0062bb22db5cd638d",
+      "source": "https://graphicburger.com/photo-mockups-iphone-ipad-macbook/"
+    },
+    {
+      "filename": "A4 Paper PSD MockUp.psd",
+      "bytes": 37709188,
+      "sha256": "cc5a07a456baa1fbd215d8715678e52fcb283b4ab493f7d27c27078782507c13",
+      "source": "https://graphicburger.com/a4-paper-psd-mockup/"
+    }
+  ],
+  "inventory": {
+    "loose_psd": 2103,
+    "zip_files": 532,
+    "zip_psd_members": 42,
+    "unreadable_archives": 0
+  },
+  "identical_sha256": [],
+  "same_filename": []
+}

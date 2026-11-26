@@ -1,0 +1,46 @@
+{
+  "photopea": {
+    "transfer": {
+      "image": "/preview.png",
+      "title": "Media collection",
+      "instruction": "Apply the supplied badge to the lending catalogue throughout the media proof. Keep the conservation record and donor inventory stamps intact. Use the supplied badge artwork. Preserve the illustration and editable layer relationships. Save and reopen the PSD, then deliver the editable PSD and its PNG preview."
+    },
+    "current": {
+      "image": "/neural.png",
+      "title": "Neural atlas",
+      "instruction": "Ensure the atlas edition seals match the supplied badge in both the index and the main plate. Keep the teaching archive stamp and the illustration as supplied. Use the supplied badge artwork. Preserve the illustration and editable layer relationships. Save and reopen the PSD, then deliver the editable PSD and its PNG preview."
+    }
+  },
+  "calc": {
+    "transfer": {
+      "title": "Research run counts",
+      "instruction": "In the Runs sheet, enter a SUM formula in B6 that totals the four response counts in B2:B5. Preserve the original labels and counts, then submit the workbook.",
+      "rows": [
+        [
+          "S66 execution stage",
+          "Response count"
+        ],
+        [
+          "Source update",
+          1
+        ],
+        [
+          "Fresh-target decisions",
+          12
+        ],
+        [
+          "Error-feedback continuation",
+          7
+        ],
+        [
+          "Residual-branch continuation",
+          5
+        ],
+        [
+          "Total",
+          null
+        ]
+      ]
+    }
+  }
+}

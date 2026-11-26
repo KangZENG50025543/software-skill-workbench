@@ -1,0 +1,17 @@
+application	family	condition	submitted	reopened	strict_delivery	strict_in_time	correct_cells	requested_cells	native_reference_render	positive_control_passed
+Photopea	tablet	none	True	True	False	False			True	False
+Photopea	tablet	raw	True	True	False	False			True	False
+Photopea	tablet	initial	True	True	False	False			True	False
+Photopea	tablet	updated	True	True	False	False			True	False
+Photopea	letterhead	none	True	True	True	True			True	True
+Photopea	letterhead	raw	True	True	True	True			True	True
+Photopea	letterhead	initial	True	True	True	False			True	True
+Photopea	letterhead	updated	True	True	True	True			True	True
+Calc	147-48	none	False	True	False		5	18		
+Calc	147-48	raw	False	True	False		5	18		
+Calc	147-48	initial	True	True	False		5	18		
+Calc	147-48	updated	False	True	False		5	18		
+Calc	440-24	none	False	True	False		0	20		
+Calc	440-24	raw	True	True	False		0	20		
+Calc	440-24	initial	True	True	False		10	20		
+Calc	440-24	updated	True	True	False		10	20		

@@ -1,0 +1,68 @@
+{
+  "tutorial": "tutorial.md",
+  "tutorial_url": "https://www.photopea.com/learn/smart-objects",
+  "feedback_file": "feedback.md",
+  "cases": [
+    {
+      "id": "source",
+      "role": "source",
+      "title": "Botanical plate",
+      "title_zh": "植物图版",
+      "instruction": "Update the botanical publication's badge wherever it appears in this proof sheet. Use the supplied badge artwork. Preserve the illustration and editable layer relationships. Save and reopen the PSD, then deliver the editable PSD and its PNG preview.",
+      "start_psd": "packs/source/public/start.psd",
+      "start_png": "packs/source/public/start.png",
+      "replacement_png": "packs/source/public/replacement.png",
+      "credits": "packs/source/public/credits.json",
+      "artist": "Mariana Ruiz LadyofHats",
+      "artwork_source": "https://commons.wikimedia.org/wiki/File:Mature_flower_diagram.svg",
+      "tutorial": "tutorial.md"
+    },
+    {
+      "id": "feedback",
+      "role": "feedback",
+      "title": "Survey plate",
+      "title_zh": "野外调查图版",
+      "instruction": "Update the survey publication badges for the new edition. Keep the specimen archive and existing layout intact. Use the supplied badge artwork. Preserve the illustration and editable layer relationships. Save and reopen the PSD, then deliver the editable PSD and its PNG preview.",
+      "start_psd": "packs/feedback/public/start.psd",
+      "start_png": "packs/feedback/public/start.png",
+      "replacement_png": "packs/feedback/public/replacement.png",
+      "credits": "packs/feedback/public/credits.json",
+      "artist": "Mariana Ruiz Villarreal LadyofHats",
+      "artwork_source": "https://commons.wikimedia.org/wiki/File:Culex_pipiens_diagram_en.svg",
+      "tutorial": "tutorial.md",
+      "correction": "Only the survey publication is changing its badge. Keep the specimen archive exactly as supplied, even when its stamp looks like the old publication badge. In the revised layout, check the publication copies against the supplied artwork and check the archive against its starting appearance."
+    },
+    {
+      "id": "transfer",
+      "role": "target",
+      "title": "Media collection",
+      "title_zh": "介质藏品目录",
+      "instruction": "Apply the supplied badge to the lending catalogue throughout the media proof. Keep the conservation record and donor inventory stamps intact. Use the supplied badge artwork. Preserve the illustration and editable layer relationships. Save and reopen the PSD, then deliver the editable PSD and its PNG preview.",
+      "start_psd": "packs/transfer/public/start.psd",
+      "start_png": "packs/transfer/public/start.png",
+      "replacement_png": "packs/transfer/public/replacement.png",
+      "credits": "packs/transfer/public/credits.json",
+      "artist": "Fastfission",
+      "artwork_source": "https://commons.wikimedia.org/wiki/File:Floppy_disk_internal_diagram.svg",
+      "tutorial": "tutorial.md"
+    },
+    {
+      "id": "current",
+      "role": "target",
+      "title": "Neural atlas",
+      "title_zh": "神经图谱",
+      "instruction": "Ensure the atlas edition seals match the supplied badge in both the index and the main plate. Keep the teaching archive stamp and the illustration as supplied. Use the supplied badge artwork. Preserve the illustration and editable layer relationships. Save and reopen the PSD, then deliver the editable PSD and its PNG preview.",
+      "start_psd": "packs/current/public/start.psd",
+      "start_png": "packs/current/public/start.png",
+      "replacement_png": "packs/current/public/replacement.png",
+      "credits": "packs/current/public/credits.json",
+      "artist": "LadyofHats",
+      "artwork_source": "https://commons.wikimedia.org/wiki/File:Complete_neuron_cell_diagram_en.svg",
+      "tutorial": "tutorial.md"
+    }
+  ],
+  "feedback": {
+    "correction": "Only the survey publication is changing its badge. Keep the specimen archive exactly as supplied, even when its stamp looks like the old publication badge. In the revised layout, check the publication copies against the supplied artwork and check the archive against its starting appearance.",
+    "source": "An editorial note authored for this demo."
+  }
+}
