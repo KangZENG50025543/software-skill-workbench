@@ -22,6 +22,69 @@
   "experience_sha256": "7ba691c5d1f2600ab6381974b23c47bd19706aa4fb614e1c6fa02a46c4290013",
   "successful_responses": 3,
   "tokens": 2298,
+  "action_log": [
+    {
+      "action": {
+        "op": "inspect",
+        "sheet": "Runs",
+        "range": "A1:B6"
+      },
+      "feedback": {
+        "ok": true,
+        "values": [
+          [
+            "S66 execution stage",
+            "Response count"
+          ],
+          [
+            "Source update",
+            1
+          ],
+          [
+            "Fresh-target decisions",
+            12
+          ],
+          [
+            "Error-feedback continuation",
+            7
+          ],
+          [
+            "Residual-branch continuation",
+            5
+          ],
+          [
+            "Total",
+            null
+          ]
+        ]
+      }
+    },
+    {
+      "action": {
+        "op": "write",
+        "sheet": "Runs",
+        "cells": {
+          "B6": "=SUM(B2:B5)"
+        }
+      },
+      "feedback": {
+        "ok": true,
+        "edited_cells": 1,
+        "sheet": "Runs"
+      }
+    },
+    {
+      "action": {
+        "op": "submit"
+      },
+      "feedback": {
+        "ok": true,
+        "submitted": true,
+        "native_readback": "3c65462f5f1b1845fd5c6d5df5e46293f3d646829767fa283548d77252413f51",
+        "artifact_sha256": "40ead63a786e352a38a09d167df0a2aa536aa60cd4e4275e0bbc7c3830d273b6"
+      }
+    }
+  ],
   "source": "Live run started through the distribution browser interface.",
   "files": {
     "submitted.xlsx": "40ead63a786e352a38a09d167df0a2aa536aa60cd4e4275e0bbc7c3830d273b6"

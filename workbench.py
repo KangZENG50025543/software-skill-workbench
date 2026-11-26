@@ -20,6 +20,11 @@ STATIC = ROOT / "web"
 ARMS = {"none", "raw", "initial", "updated"}
 APP_EXT = {"photopea": ".psd", "calc": ".xlsx"}
 ARTIFACT_NAMES = {"delivery.psd", "working.xlsx", "submitted.xlsx", "result.json", "preview.png", "v1.json", "v2.json", "v1.md", "v2.md", "diff.json", "feedback.json"}
+RECORDED_FILES = {
+    "photopea": ("delivery.psd", "preview.png", "receipt.json"),
+    "calc": ("submitted.xlsx", "receipt.json"),
+}
+
 gate = threading.Lock()
 retry_lock = threading.Lock()
 
@@ -34,6 +39,19 @@ def save_json(path, value):
 def safe_output(folder):
     result = folder / "out"
     return [p for p in result.glob("*") if p.is_file() and p.name in ARTIFACT_NAMES]
+
+def calc_action_log(folder):
+    """Read completed per-turn commands and feedback while a local job is running."""
+    rows = []
+    for path in sorted(folder.glob("turn-*/action.json")):
+        try:
+            entry = read_json(path)
+        except (FileNotFoundError, json.JSONDecodeError):
+            # The adapter may still be writing the current turn.
+            continue
+        rows.append({"action": entry.get("action"), "feedback": entry.get("feedback")})
+    return rows
+
 
 def process_job(job, spec, uploads, learned):
     with gate:
@@ -100,12 +118,35 @@ class Handler(BaseHTTPRequestHandler):
     def data(self, value, code=200):
         self.send_bytes(json.dumps(value,ensure_ascii=False).encode(), "application/json; charset=utf-8", code)
 
+    def recorded_example(self, app, filename):
+        directory = ROOT / "examples" / app
+        if filename:
+            if filename not in RECORDED_FILES[app] or not (directory / filename).is_file():
+                return self.data({"error": "Unknown recorded output"}, 404)
+            path = directory / filename
+            return self.send_bytes(path.read_bytes(), mimetypes.guess_type(filename)[0]
+                                   or "application/octet-stream", filename=filename)
+
+        receipt = directory / "receipt.json"
+        if not receipt.is_file():
+            return self.data({"error": "Recorded example is unavailable"}, 404)
+        result = read_json(receipt)
+        files = [{"name": name, "href": f"/api/examples/{app}/{name}"}
+                 for name in RECORDED_FILES[app] if (directory / name).is_file()]
+        record = {"app": app, "condition": result["condition"], "result": result, "files": files}
+        if app == "calc" and (directory / "submitted.xlsx").is_file():
+            record["workbook_preview"] = workbook_preview(directory / "submitted.xlsx")
+        return self.data(record)
+
     def do_GET(self):
         path = urlsplit(self.path).path
         if self.headers.get("Host") != self.server.address:
             return self.data({"error":"Invalid local host"},403)
         if path == "/api/session":
             return self.data({"token": self.server.token})
+        example = re.fullmatch(r"/api/examples/(photopea|calc)(?:/([a-z0-9.]+))?", path)
+        if example:
+            return self.recorded_example(*example.groups())
         if path == "/api/jobs":
             jobs = []
             for d in sorted(self.server.jobs.iterdir(),key=lambda p:p.stat().st_mtime,reverse=True):
@@ -124,6 +165,8 @@ class Handler(BaseHTTPRequestHandler):
                     return self.data({"error":"Missing output"},404)
                 return self.send_bytes(file.read_bytes(),mimetypes.guess_type(file.name)[0] or "application/octet-stream",filename=file.name)
             obj=read_json(job / "status.json")
+            if obj["app"] == "calc":
+                obj["action_log"] = calc_action_log(job / "out")
             obj["files"]=[{"name":p.name,"bytes":p.stat().st_size,"href":path+"/"+p.name} for p in paths]
             if obj["state"] in ("finished","error") and (job/"out/result.json").is_file():
                 obj["result"]=read_json(job/"out/result.json")

@@ -14,6 +14,10 @@ py -3.12 -m venv .venv
 
 On Linux use `python3.12 -m venv .venv`, then use `.venv/bin/python` for the install and launch commands. The browser opens a local page at `http://127.0.0.1:8849/`. Use the printed URL if launching with `--no-browser`. Set `--port` to change the port and `--workspace` to choose where jobs and uploaded files are saved.
 
+## Inspect a recorded example
+
+Open **Recorded examples** in the workbench and select the Photopea media proof or the Calc run-count sheet. Each view shows the saved file, task instruction, action sequence and validation recorded during that run. Open a Calc action to read its command and tool feedback. Download the original deliverable or its JSON receipt from the same panel. Viewing these records uses the files in `examples/` and requires no model account.
+
 ## Run a live task
 
 Set the credentials for the application you wish to run in the launching environment. The provider may charge the account for live model calls.
@@ -25,7 +29,7 @@ Set the credentials for the application you wish to run in the launching environ
 
 1. Choose an application and a bundled task. Inspect the source file preview and task instruction.
 2. Choose an experience condition. For Photopea, **Learn from source and feedback** runs a new learning session. When it finishes, select that session to use its initial or revised procedure on a different file.
-3. Click **Run in Photopea** or **Run in Calc**. Open the run in **Run history**. Inspect the saved preview, download the PSD or XLSX, and open **Validation and actions** for the receipt.
+3. Click **Run in Photopea** or **Run in Calc**. Open the run in **Live run history**. Inspect the saved preview, download the PSD or XLSX, and open **Validation and actions** for the receipt.
 4. To use a different file, select **Use my own file**. Supply a natural-language instruction and an XLSX or a PSD with a matching-size replacement PNG. A custom task can produce an editable file even when its semantic correctness has no registered test. Verify its contents in the editor.
 
 The two bundled Photopea exercises have explicit target and protection checks. Calc's bundled task writes a SUM formula in the supplied run-count sheet. The references in `examples/` are recorded outputs available before configuring any provider. Fresh execution uses the model, local adapters and installed editors.
@@ -37,4 +41,4 @@ The two bundled Photopea exercises have explicit target and protection checks. C
 - `examples/` contains outputs from the two live workbench acceptance runs. The distributed examples are development exercises. The separate prospective family results measure transfer.
 - `THIRD_PARTY.md` records material-specific terms. The project-owned release code is under the MIT license in `LICENSE`.
 
-[Download the fixed-version ZIP, demo video and captions](https://github.com/KangZENG50025543/software-skill-workbench/releases/tag/naacl2027-demo-rc2)
+[Download the fixed-version ZIP, demo video and captions](https://github.com/KangZENG50025543/software-skill-workbench/releases/tag/naacl2027-demo-rc3)
